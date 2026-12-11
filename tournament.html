@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tournaments - GameHub</title>
+
+<!-- ===================== 1. CSS ===================== -->
+<style>
+  body {
+    margin: 0;
+    background: #0B0F19;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #151B2B;
+  }
+
+  .box1 {
+    color: #8B5CF6;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+
+  nav a:hover {
+    color: #8B5CF6;
+  }
+
+  button {
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #7C3AED;
+  }
+
+  .box2 {
+    padding: 40px 30px 0 30px;
+  }
+
+  .box3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 30px;
+  }
+
+  .box4, .box5, .box6 {
+    background: #151B2B;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .box4 button, .box5 button, .box6 button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .game {
+    color: #38BDF8;
+    font-size: 12px;
+    font-weight: bold;
+  }
+
+  .joined {
+    background: #10B981;
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    color: gray;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- ===================== 2. HTML ===================== -->
+
+<header>
+  <h2 class="box1">GameHub</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Community</a>
+    <a href="#">Find Players</a>
+    <a href="#">Tournaments</a>
+  </nav>
+  <button>Join Community</button>
+</header>
+
+<div class="box2">
+  <h1>TOURNAMENTS</h1>
+  <h2>Upcoming Tournaments</h2>
+</div>
+
+<div class="box3">
+
+  <div class="box4">
+    <p class="game">VALORANT</p>
+    <h3>Rookie Spike Cup</h3>
+    <p>📅 May 18, 2025 • 6:00 PM EST</p>
+    <p>🏆 $500 Prize Pool</p>
+    <button onclick="showMessage(this)">Join</button>
+  </div>
+
+  <div class="box5">
+    <p class="game">PUBG MOBILE</p>
+    <h3>Weekend 4v4 Open</h3>
+    <p>📅 May 24, 2025 • 3:00 PM EST</p>
+    <p>🏆 $250 Prize Pool</p>
+    <button onclick="showMessage(this)">Join</button>
+  </div>
+
+  <div class="box6">
+    <p class="game">FORTNITE</p>
+    <h3>Zero Build Starter</h3>
+    <p>📅 May 31, 2025 • 5:00 PM EST</p>
+    <p>🏆 $300 Prize Pool</p>
+    <button onclick="showMessage(this)">Join</button>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2025 GameHub. Built for Gamers.</p>
+</footer>
+
+
+<!-- ===================== 3. JAVASCRIPT ===================== -->
+<script>
+  
+   function showMessage(btn) {
+    if (btn.innerText == "Join") {
+      btn.innerText = "Joined";
+      btn.style.background = "#10B981";
+    } else {
+      btn.innerText = "Join";
+      btn.style.background = "#8B5CF6";
+    }
+  }
+</script>
+
+</body>
+</html>
