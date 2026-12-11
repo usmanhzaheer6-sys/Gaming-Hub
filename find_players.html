@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Players - GameHub</title>
+
+<!-- ===================== 1. CSS ===================== -->
+<style>
+  body {
+    margin: 0;
+    background: #0B0F19;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #151B2B;
+  }
+
+  .box1 {
+    color: #8B5CF6;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+
+  nav a:hover {
+    color: #8B5CF6;
+  }
+
+  button {
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #7C3AED;
+  }
+
+  .box2 {
+    padding: 40px 30px 20px 30px;
+  }
+
+  .box3 {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    margin: 0 30px 30px 30px;
+    background: #151B2B;
+    border-radius: 10px;
+  }
+
+  input, select {
+    flex: 1;
+    padding: 12px;
+    background: #0B0F19;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 8px;
+  }
+
+  input {
+    flex: 2;
+  }
+
+  .box4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 30px;
+  }
+
+  .card {
+    background: #151B2B;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .card button {
+    width: 100%;
+  }
+
+  .card h3 {
+    margin: 8px 0 15px 0;
+  }
+
+  .card span {
+    color: #38BDF8;
+    font-size: 12px;
+    font-weight: bold;
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    color: gray;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- ===================== 2. HTML ===================== -->
+
+<header>
+  <h2 class="box1">GameHub</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Community</a>
+    <a href="#">Find Players</a>
+    <a href="#">Tournaments</a>
+  </nav>
+  <button>Join Community</button>
+</header>
+
+<div class="box2">
+  <h1>FIND PLAYERS</h1>
+  <p>Discover teammates ready to queue up right now.</p>
+</div>
+
+<div class="box3">
+  <input type="text" placeholder="Search by username or rank...">
+  <select>
+    <option>All Games</option>
+    <option>PUBG</option>
+    <option>Fortnite</option>
+    <option>Valorant</option>
+    <option>Tekken 8</option>
+    <option>Apex Legends</option>
+    <option>Call of Duty</option>
+    <option>Rocket League</option>
+    <option>League of Legends</option>
+    <option>Overwatch 2</option>
+    <option>Counter-Strike 2</option>
+  </select>
+  <select>
+    <option>All Platforms</option>
+    <option>PC</option>
+    <option>PlayStation</option>
+    <option>Xbox</option>
+  </select>
+</div>
+
+<div class="box4">
+
+  <div class="card">
+    <span>PUBG</span>
+    <h3>NYX_SHADOW</h3>
+    <button onclick="showMessage(this)">Connect</button>
+  </div>
+
+  <div class="card">
+    <span>FORTNITE</span>
+    <h3>SOLAR_FLARE</h3>
+    <button onclick="showMessage(this)">Connect</button>
+  </div>
+
+  <div class="card">
+    <span>VALORANT</span>
+    <h3>VORTEX_99</h3>
+    <button onclick="showMessage(this)">Connect</button>
+  </div>
+
+  <div class="card">
+    <span>TEKKEN 8</span>
+    <h3>KAZE_PRO</h3>
+    <button onclick="showMessage(this)">Connect</button>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2025 GameHub. Built for Gamers.</p>
+</footer>
+
+
+<!-- ===================== 3. JAVASCRIPT ===================== -->
+<script>
+  function showMessage(btn) {
+    if (btn.innerText == "Connect") {
+      btn.innerText = "Connected";
+      btn.style.background = "#10B981";
+    } else {
+      btn.innerText = "Connect";
+      btn.style.background = "#8B5CF6";
+    }
+  }
+</script>
+
+</body>
+</html>
