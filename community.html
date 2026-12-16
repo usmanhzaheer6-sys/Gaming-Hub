@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Community - GameHub</title>
+
+<!-- ===================== 1. CSS ===================== -->
+<style>
+  body {
+    margin: 0;
+    background: rgb(11, 15, 25);
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgb(21, 27, 43);
+  }
+
+  .box1 {
+    color: rgb(139, 92, 246);
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+
+  nav a:hover {
+    color: rgb(139, 92, 246);
+  }
+
+  button, .box3 {
+    background: rgb(139, 92, 246);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .box2 {
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .box4, .box10, .box14 {
+    padding: 0 30px 40px 30px;
+  }
+
+  .box5 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .box6, .box7, .box8, .box9, .box11, .box12, .box13, .box15 {
+    background: rgb(21, 27, 43);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  input, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: none;
+    border-radius: 8px;
+  }
+
+  .box15 {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: gray;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- ===================== 2. HTML ===================== -->
+
+<header>
+  <h2 class="box1">GameHub</h2>
+  <nav>
+    <a href="index">Home</a>
+    <a href="community.html">Community</a>
+    <a href="tournament.html">Tournaments</a>
+    <a href="find_players.html">Find Players</a>
+  </nav>
+  <button>Login</button>
+</header>
+
+<div class="box2">
+  <h1>Join the GameHub Community</h1>
+  <p>Find teammates, share tips and talk about your favorite games.</p>
+  <a href="#join" class="box3">Join Now</a>
+</div>
+
+<div class="box4">
+  <h2>Game Groups</h2>
+  <div class="box5">
+
+    <div class="box6">
+      <h3>VALORANT</h3>
+      <p>4,200 members</p>
+      <button onclick="joinGroup(this)">Join Group</button>
+    </div>
+
+    <div class="box7">
+      <h3>PUBG MOBILE</h3>
+      <p>3,800 members</p>
+      <button onclick="joinGroup(this)">Join Group</button>
+    </div>
+
+    <div class="box8">
+      <h3>TEKKEN 8</h3>
+      <p>1,900 members</p>
+      <button onclick="joinGroup(this)">Join Group</button>
+    </div>
+
+    <div class="box9">
+      <h3>FORTNITE</h3>
+      <p>2,600 members</p>
+      <button onclick="joinGroup(this)">Join Group</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="box10">
+  <h2>Recent Discussions</h2>
+
+  <div class="box11">
+    <h3>Looking for a Valorant duo (Gold rank)</h3>
+    <p>by Ali_K | 12 replies</p>
+  </div>
+  <br>
+  <div class="box12">
+    <h3>Best sensitivity settings for PUBG Mobile?</h3>
+    <p>by Sara_Pro | 28 replies</p>
+  </div>
+  <br>
+  <div class="box13">
+    <h3>Squad needed for weekend Fortnite tournament</h3>
+    <p>by Zain_77 | 17 replies</p>
+  </div>
+</div>
+
+<div class="box14" id="join">
+  <h2 style="text-align: center;">Become a Member</h2>
+
+  <form class="box15" onsubmit="joinCommunity(event)">
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="email" placeholder="Email" required>
+
+    <select id="game">
+      <option>VALORANT</option>
+      <option>PUBG MOBILE</option>
+      <option>TEKKEN 8</option>
+      <option>FORTNITE</option>
+      
+
+    </select>
+
+    <button type="submit">Join Community</button>
+  </form>
+</div>
+
+<footer>
+  <p>&copy; 2025 GameHub. Built for Gamers.</p>
+</footer>
+
+<!-- ===================== 3. JAVASCRIPT ===================== -->
+<script>
+
+  function joinGroup(button) {
+    if (button.textContent == "Join Group") {
+      button.textContent = "Joined ✓";
+    } else {
+      button.textContent = "Join Group";
+    }
+  }
+
+  function joinCommunity(event) {
+    event.preventDefault(); 
+
+    alert("Welcome to Community");
+  }
+</script>
+
+</body>
+</html>
