@@ -110,32 +110,40 @@
   <h2>Featured Games</h2>
   <div class="box4">
 
+
     <div class="box5">
       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzOXK0StZlgbPbQgL7TDEO0809p75h4urvzMbrquEMiw&s=10" alt="Valorant">
-
       <h3>VALORANT</h3>
-      <button class="box6" onclick="showMessage()">Explore Hub</button>
+      <button id="link" class="box6" onclick="showMessage()">Explore Hub</button>
     </div>
+
+
+    <div class="box5">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1UHTAuVn2HrVGICNU3TQBa6_-ffNspMJVV2Hen8Dii-mDAYXkOa3p-5E&s=10" alt="FC27">
+      <h3>FC27</h3>
+      <button id="link5" class="box6" onclick="showMessage()">Explore Hub</button>
+    </div>
+
 
     <div class="box7">
       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFkB7XOi4xnyS4EdYCyZ5S5PtmMXq85brPgQ4uUviYSA&s=10" alt="PUBG Mobile">
-
       <h3>PUBG MOBILE</h3>
-      <button class="box8" onclick="showMessage()">Explore Hub</button>
+      <button id="link4" class="box8" onclick="showMessage()">Explore Hub</button>
     </div>
 
     <div class="box9">
       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqFg5yffltBPqfsD2C0dEI6qXL83-7o-TL8O6epJyx_A&s=10" alt="TAKKEN 8">
       <h3>TEKKEN 8</h3>
-      <button class="box10" onclick="showMessage()">Explore Hub</button>
+      <button id="link3" class="box10" onclick="showMessage()">Explore Hub</button>
     </div>
+
 
     <div class="box11">
       <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmfo4y74z03yw07ohsjgs0qj7" alt="FORTNITE">
-
       <h3>FORTNITE</h3>
-      <button class="box12" onclick="showMessage()">Explore Hub</button>
+      <button id="link2" class="box12" onclick="showMessage()">Explore Hub</button>
     </div>
+
 
   </div>
 </div>
@@ -147,9 +155,30 @@
 
 <!-- ===================== 3. JAVASCRIPT ===================== -->
 <script>
+   document.getElementById("link").addEventListener("click", function () {
+    window.location.href = "find_players.html";
+  });
+
+  document.getElementById("link2").addEventListener("click", function () {
+    window.location.href = "find_players.html";
+  });
+
+  document.getElementById("link3").addEventListener("click", function () {
+    window.location.href = "find_players.html";
+  });
+
+  document.getElementById("link4").addEventListener("click", function () {
+    window.location.href = "find_players.html";
+  });
+
+  document.getElementById("link5").addEventListener("click", function () {
+    window.location.href = "find_players.html";
+  });
+
   function showMessage() {
-    window.alert("Button clicked!");
+    window.alert("WANT TO FIND PLAYERS?");
   }
+  
 </script>
 
 </body>
