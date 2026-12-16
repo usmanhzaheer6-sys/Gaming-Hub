@@ -7,7 +7,7 @@
 <style>
   body {
     margin: 0;
-    background: #0B0F19;
+    background: rgb(11, 15, 25);
     color: white;
     font-family: Arial, sans-serif;
   }
@@ -17,11 +17,11 @@
     justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
-    background: #151B2B;
+    background: rgb(21, 27, 43);
   }
 
   .box1 {
-    color: #8B5CF6;
+    color: rgb(139, 92, 246);
   }
 
   nav a {
@@ -31,11 +31,11 @@
   }
 
   nav a:hover {
-    color: #8B5CF6;
+    color: rgb(139, 92, 246);
   }
 
   button {
-    background: #8B5CF6;
+    background: rgb(139, 92, 246);
     color: white;
     border: none;
     padding: 10px 20px;
@@ -44,7 +44,7 @@
   }
 
   button:hover {
-    background: #7C3AED;
+    background: rgb(124, 58, 237);
   }
 
   .box2 {
@@ -56,16 +56,16 @@
     gap: 15px;
     padding: 15px;
     margin: 0 30px 30px 30px;
-    background: #151B2B;
+    background: rgb(21, 27, 43);
     border-radius: 10px;
   }
 
   input, select {
     flex: 1;
     padding: 12px;
-    background: #0B0F19;
+    background: rgb(11, 15, 25);
     color: white;
-    border: 1px solid #333;
+    border: 1px solid rgb(51, 51, 51);
     border-radius: 8px;
   }
 
@@ -81,7 +81,7 @@
   }
 
   .card {
-    background: #151B2B;
+    background: rgb(21, 27, 43);
     padding: 20px;
     border-radius: 10px;
   }
@@ -95,7 +95,7 @@
   }
 
   .card span {
-    color: #38BDF8;
+    color: rgb(56, 189, 248);
     font-size: 12px;
     font-weight: bold;
   }
@@ -116,12 +116,12 @@
 <header>
   <h2 class="box1">GameHub</h2>
   <nav>
-    <a href="#">Home</a>
-    <a href="#">Community</a>
-    <a href="#">Find Players</a>
-    <a href="#">Tournaments</a>
+    <a href="index.html">Home</a>
+    <a href="community.html">Community</a>
+    <a href="find_players.html">Find Players</a>
+    <a href="tournament.html">Tournaments</a>
   </nav>
-  <button>Join Community</button>
+  <a href="community.html"><button>Join Community</button></a>
 </header>
 
 <div class="box2">
@@ -190,10 +190,10 @@
   function showMessage(btn) {
     if (btn.innerText == "Connect") {
       btn.innerText = "Connected";
-      btn.style.background = "#10B981";
+      btn.style.background = "rgb(16, 185, 129)";
     } else {
       btn.innerText = "Connect";
-      btn.style.background = "#8B5CF6";
+      btn.style.background = "rgb(139, 92, 246)";
     }
   }
 </script>
