@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - GameHub</title>
+
+<!-- ===================== 1. CSS ===================== -->
+<style>
+  body {
+    margin: 0;
+    background: rgb(11, 15, 25);
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgb(21, 27, 43);
+  }
+
+  .box1 {
+    color: rgb(139, 92, 246);
+    align-items: center;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+
+  nav a:hover {
+    color: rgb(139, 92, 246);
+  }
+
+  .box2 {
+    max-width: 320px;
+    margin: 60px auto;
+    padding: 30px;
+    background: rgb(21, 27, 43);
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  input, button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+  }
+
+  button {
+    background: rgb(139, 92, 246);
+    color: white;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: rgb(124, 58, 237);
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: gray;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- ===================== 2. HTML ===================== -->
+
+<header>
+  <h2 style="color: rgb(139, 92, 246);">GameHub</h2>
+  <nav cla>
+    <a href="index.html">Home</a>
+    <a href="community.html">Community</a>
+    <a href="find_players.html">Find Players</a>
+    <a href="tournament.html">Tournaments</a>
+  </nav>
+</header>
+
+<div class="box2">
+  <h2>Login</h2>
+
+  <form>
+    <input type="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button>Login</button>
+  </form>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 GameHub. Built for Gamers.</p>
+</footer>
+
+
+</body>
+</html>
